@@ -9,5 +9,11 @@ You can run the complete performance test suite via gradle with
 **Note:** running the full suite takes approximately 2.5 hours!
 
 You can also run a single test as follows:
-1. Compile the jmh-jar file: ``gradle jmhJar``
+
+1. Compile the jmh-jar file: 
+
+    gradle jmhJar
+
 2. Run a single test from your IDE, e.g. 
+
+    java org.decimal4j.jmh.AddBenchmark
