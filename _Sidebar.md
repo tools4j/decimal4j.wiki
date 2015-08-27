@@ -1,9 +1,5 @@
-Quick Start
-
-Features
+[Examples](Examples)
 
 [Javadoc API](http://decimal4j.org/javadoc)
-
-Maven/Gradle
 
 [Performance](Performance)
