@@ -1,4 +1,4 @@
-[Home](https://github.com/tools4j/decimal4j)
+(back to [main](https://github.com/tools4j/decimal4j) page)
 
 ***
 
