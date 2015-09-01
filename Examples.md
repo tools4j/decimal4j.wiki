@@ -4,7 +4,8 @@
 * [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#example-3-mean-and-standard-deviation-with-mutabledecimal)
 * [Example 4: Addition](#example-4-addition)
 * [Example 5: Multiplication](#example-5-multiplication)
-* [Example 6: Gauss–Legendre to Calculate Digits of PI](#example-6-gausslegendre-to-calculate-digits-of-pi)
+* [Example 6: Square Root of Two](#example-6-square-root-of-two)
+* [Example 7: Gauss–Legendre to Calculate Digits of PI](#example-7-gausslegendre-to-calculate-digits-of-pi)
 
 ***
 
@@ -177,7 +178,20 @@ a*d = 2.00000
 
 ***
 
-#### Example 6: Gauss–Legendre to Calculate Digits of PI
+#### Example 5: Square Root of Two
+
+```java
+public class Sqrt {
+	public static void main(String[] args) {
+		System.out.println("sqrt(2)=" + Decimal18f.valueOf(2).sqrt());
+		System.out.println("sqrt(2)=" + Math.sqrt(2));
+	}
+}
+```
+
+***
+
+#### Example 7: Gauss–Legendre to Calculate Digits of PI
 ```java
 public class Pi {
 	
