@@ -18,7 +18,7 @@ public class ZeroGarbage {
 		long c = arith.fromDouble(0.125);
 		long d = arith.fromUnscaled(1, arith.getScale());
 
-		System.out.println("NATIVE: print values");
+		System.out.println("ZERO GARBAGE: print values");
 		System.out.print("a = ");arith.toString(a, System.out);
 		System.out.println();
 		System.out.print("b = ");arith.toString(b, System.out);
@@ -29,7 +29,7 @@ public class ZeroGarbage {
 		System.out.println();
 		
 		System.out.println();
-		System.out.println("NATIVE: add values");
+		System.out.println("ZERO GARBAGE: add values");
 		long sumAB = arith.add(a, b);
 		long sumCD = arith.add(c, d);
 		System.out.print("a+b = ");arith.toString(sumAB, System.out);
@@ -38,7 +38,7 @@ public class ZeroGarbage {
 		System.out.println();
 		
 		System.out.println();
-		System.out.println("NATIVE: calculate average");
+		System.out.println("ZERO GARBAGE: calculate average");
 		long avgAB = arith.avg(a, b);
 		long avgCD = arith.avg(c, d);
 		long avgABCD = arith.divideByLong(arith.add(sumAB, sumCD), 4);
@@ -50,7 +50,7 @@ public class ZeroGarbage {
 		System.out.println();
 
 		System.out.println();
-		System.out.println("NATIVE: round up/down");
+		System.out.println("ZERO GARBAGE: round up/down");
 		long avgBCdup = arith.deriveArithmetic(RoundingMode.UP).avg(b, c);
 		long avgBCdown = arith.deriveArithmetic(RoundingMode.DOWN).avg(b, c);
 		System.out.print("UP:   (b+c)/2 = ");arith.toString(avgBCdup, System.out);
@@ -59,7 +59,7 @@ public class ZeroGarbage {
 		System.out.println();
 
 		System.out.println();
-		System.out.println("NATIVE: round to 2 decimal places");
+		System.out.println("ZERO GARBAGE: round to 2 decimal places");
 		DecimalArithmetic arith2 = arith.deriveArithmetic(2);
 		long rounded = arith.round(c, 2);
 		long scaled = arith2.fromUnscaled(c, arith.getScale());
@@ -72,26 +72,26 @@ public class ZeroGarbage {
 ```
 will output
 ```
-NATIVE: print values
+ZERO GARBAGE: print values
 a = 4.000
 b = 1.500
 c = 0.125
 d = 0.001
 
-NATIVE: add values
+ZERO GARBAGE: add values
 a+b = 5.500
 c+d = 0.126
 
-NATIVE: calculate average
+ZERO GARBAGE: calculate average
 (a+b)/2 = 2.750
 (c+d)/2 = 0.063
 (a+b+c+d)/4 = 1.407
 
-NATIVE: round up/down
+ZERO GARBAGE: round up/down
 UP:   (b+c)/2 = 0.813
 DOWN: (b+c)/2 = 0.812
 
-NATIVE: round to 2 decimal places
+ZERO GARBAGE: round to 2 decimal places
 0.130
 0.13
 ```
