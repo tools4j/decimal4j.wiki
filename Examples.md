@@ -4,7 +4,7 @@
 * [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#example-3-mean-and-standard-deviation-with-mutabledecimal)
 * [Example 4: Addition](#example-4-addition)
 * [Example 5: Multiplication](#example-5-multiplication)
-
+* [Example 6: Gauss–Legendre to Calculate Digits of PI](#example-6-gauss-legendre-to-calculate-digits-of-pi)
 ***
 
 #### Example 1: Interest Calculation
@@ -175,3 +175,40 @@ a*d = 2.00000
 ```
 
 ***
+
+#### Example 6: Gauss–Legendre to Calculate Digits of PI
+```java
+public class Pi {
+	
+	public static void main(String[] args) {
+		Decimal17f a = Decimal17f.ONE;
+		Decimal17f b = Decimal17f.TWO.sqrt().shiftRight(1);//1/sqrt(2) == sqrt(2)/2
+		Decimal17f t = Decimal17f.ONE.divide(4);
+		Decimal17f p = Decimal17f.ONE;
+		for (int i = 0; i < 3; i++) {
+			System.out.println("step " + (i+1) + ": " + pi(a, b, t, p));
+			Decimal17f an = a.avg(b);
+			Decimal17f bn = a.multiply(b).sqrt();
+			Decimal17f tn = t.subtract(p.multiply(a.subtract(an).square()));
+			Decimal17f pn = p.shiftLeft(1);
+			a = an;
+			b = bn;
+			t = tn;
+			p = pn;
+		}
+		System.out.println("RESULT: " + pi(a, b, t, p));
+		System.out.println("DOUBLE: " + Math.PI);
+	}
+	private static Decimal<?> pi(Decimal17f a, Decimal17f b, Decimal17f t, Decimal17f p) {
+		return a.add(b).square().divide(t).shiftRight(2);
+	}
+}
+```
+will output
+```
+step 1: 2.91421356237309503
+step 2: 3.14057925052216826
+step 3: 3.14159264621354222
+RESULT: 3.14159265358979315
+DOUBLE: 3.141592653589793
+```
