@@ -242,5 +242,5 @@ See [DecimalArithmetic API](DecimalArithmetic API)
 
 ***
 
-#### Example 9: Gauss–Legendre to Calculate Digits of PI
+#### Example 9: Rounding Doubles with the DoubleRounder utility
 See [DoubleRounder Utility](DoubleRounder Utility)
