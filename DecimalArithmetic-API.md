@@ -63,9 +63,9 @@ public class ZeroGarbage {
 		DecimalArithmetic arith2 = arith.deriveArithmetic(2);
 		long rounded = arith.round(c, 2);
 		long scaled = arith2.fromUnscaled(c, arith.getScale());
-		arith.toString(rounded, System.out);
+		System.out.print("round(c,2) = ");arith.toString(rounded, System.out);
 		System.out.println();
-		arith2.toString(scaled, System.out);
+		System.out.print("scale(c,2) = ");arith2.toString(scaled, System.out);
 		System.out.println();
 	}
 }
@@ -92,6 +92,6 @@ UP:   (b+c)/2 = 0.813
 DOWN: (b+c)/2 = 0.812
 
 ZERO GARBAGE: round to 2 decimal places
-0.130
-0.13
+round(c,2) = 0.130
+scale(c,2) = 0.13
 ```
