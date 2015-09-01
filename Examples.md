@@ -7,6 +7,7 @@
 * [Example 6: Square Root of Two](#example-6-square-root-of-two)
 * [Example 7: Gauss–Legendre to Calculate Digits of PI](#example-7-gausslegendre-to-calculate-digits-of-pi)
 * [Example 8: Zero Garbage with DecimalArithmetic API](#example-8-zero-garbage-with-decimalarithmetic-api)
+* [Example 9: Rounding Doubles with the DoubleRounder utility](#example9-rounding-doubles-with-the-doublerounder-utility)
 
 ***
 
@@ -238,3 +239,8 @@ DOUBLE: 3.141592653589793
 
 #### Example 8: Zero Garbage with DecimalArithmetic API
 See [DecimalArithmetic API](DecimalArithmetic API)
+
+***
+
+#### Example 9: Gauss–Legendre to Calculate Digits of PI
+See [DoubleRounder Utility](DoubleRounder Utility)
