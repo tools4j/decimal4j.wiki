@@ -39,7 +39,7 @@ Circumference with 5m radius is ~31.41592653589793m
 Circumference with 5m radius is larger than 31.41m
 ```
 
-#### Example 3: Mean and Standard Deviation with ``MutableDecimal``
+##### Example 3: Mean and Standard Deviation with ``MutableDecimal``
 ```java
 public class MeanStdDev {
 	/* Random generator*/
@@ -68,4 +68,66 @@ will output something like
 Mean: 0.0111499553
 Variance: 1.0109666338
 StdDev: 1.0054683654
+```
+
+##### Example 4: Addition
+```java
+public class Add {
+	public static void main(String[] args) {
+		Decimal2f a = Decimal2f.valueOf(4);
+		Decimal2f b = Decimal2f.valueOf(1.5);
+		Decimal3f c = Decimal3f.valueOf(0.125);
+		Decimal3f d = Decimal3f.valueOf(0.5);
+
+		System.out.println("ADD: values with same scale");
+		Decimal2f sumAB = a.add(b);
+		Decimal3f sumCD = c.add(d);
+		System.out.println("a+b = " + sumAB);
+		System.out.println("c+d = " + sumCD);
+		
+		System.out.println("ADD: values with different scales");
+		Decimal2f sumAC = a.add(c, RoundingMode.HALF_UP);
+		Decimal3f sumCA = c.add(a, RoundingMode.UNNECESSARY);
+		System.out.println("a+c = " + sumAC);
+		System.out.println("c+a = " + sumCA);
+	}
+}
+```
+
+##### Example 5: Multiplication
+```java
+public class Multiply {
+	public static void main(String[] args) {
+		Decimal2f a = Decimal2f.valueOf(4);
+		Decimal2f b = Decimal2f.valueOf(1.5);
+		Decimal3f c = Decimal3f.valueOf(0.125);
+		Decimal3f d = Decimal3f.valueOf(0.5);
+		
+		System.out.println("MULTIPLY: values with same scale");
+		Decimal2f productAB = a.multiply(b);
+		Decimal3f productCD = c.multiply(d);
+		Decimal3f downCD = c.multiply(d, RoundingMode.DOWN);
+		System.out.println("a*b = " + productAB);
+		System.out.println("c*d = " + productCD);
+		System.out.println("c*d = " + downCD);
+
+		System.out.println("MULTIPLY: values with different scales");
+		Decimal2f productAC = a.multiplyBy(c);
+		Decimal2f productBC = b.multiplyBy(c);
+		Decimal2f productBD = b.multiplyBy(d);
+		Decimal3f productCA = c.multiplyBy(a);
+		System.out.println("a*c = " + productAC);
+		System.out.println("b*c = " + productBC);
+		System.out.println("b*d = " + productBD);
+		System.out.println("c*a = " + productCA);
+
+		System.out.println("MULTIPLY: exact multiplication");
+		Decimal<?> exactCD = c.multiplyExact(d);
+		Decimal6f typedCD = c.multiplyExact().by(d);
+		Decimal5f typedAD = a.multiplyExact().by(d);
+		System.out.println("c*d = " + exactCD);
+		System.out.println("c*d = " + typedCD);
+		System.out.println("a*d = " + typedAD);
+	}
+}
 ```
