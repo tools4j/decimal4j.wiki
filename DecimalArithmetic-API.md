@@ -4,6 +4,8 @@ The [DecimalArithmetic](https://github.com/tools4j/decimal4j/blob/master/src/mai
 
 See ``DecimalArithmetic`` [javadoc](http://decimal4j.org/javadoc/org/decimal4j/api/Decimal.html).
 
+***
+
 ###### Example: Zero Garbage with ``DecimalArithmetic`` API
 ```java
 public class Native {
