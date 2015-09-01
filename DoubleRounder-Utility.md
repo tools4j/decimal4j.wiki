@@ -29,6 +29,11 @@ public class RoundDouble {
 
 		System.out.println(DoubleRounder.round(oneSeventh, 15));
 		System.out.println(DoubleRounder.round(twoThirds, 15));
+
+		final double oneTenthPow18 = Math.pow(0.1, 18);
+		System.out.println();
+		System.out.println(oneTenthPow18);
+		System.out.println(DoubleRounder.round(oneTenthPow18, 18));
 	}
 }
 ```
@@ -44,4 +49,7 @@ will output:
 0.6666666667
 0.142857142857143
 0.666666666666667
+
+1.000000000000001E-18
+1.0E-18
 ```
