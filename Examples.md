@@ -183,7 +183,7 @@ a*d = 2.00000
 ```java
 public class Sqrt {
 	public static void main(String[] args) {
-		System.out.println("sqrt(2)=" + Decimal18f.valueOf(2).sqrt());
+		System.out.println("sqrt(2)=" + Decimal18f.TWO.sqrt());
 		System.out.println("sqrt(2)=" + Math.sqrt(2));
 	}
 }
