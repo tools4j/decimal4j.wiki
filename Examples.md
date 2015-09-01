@@ -93,6 +93,15 @@ public class Add {
 	}
 }
 ```
+will output
+```
+ADD: values with same scale
+a+b = 5.50
+c+d = 0.625
+ADD: values with different scales
+a+c = 4.13
+c+a = 4.125
+```
 
 ##### Example 5: Multiplication
 ```java
@@ -130,4 +139,20 @@ public class Multiply {
 		System.out.println("a*d = " + typedAD);
 	}
 }
+```
+will output
+```
+MULTIPLY: values with same scale
+a*b = 6.00
+c*d = 0.063
+c*d = 0.062
+MULTIPLY: values with different scales
+a*c = 0.50
+b*c = 0.19
+b*d = 0.75
+c*a = 0.500
+MULTIPLY: exact multiplication
+c*d = 0.062500
+c*d = 0.062500
+a*d = 2.00000
 ```
