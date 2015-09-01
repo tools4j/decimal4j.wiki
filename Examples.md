@@ -178,7 +178,7 @@ a*d = 2.00000
 
 ***
 
-#### Example 5: Square Root of Two
+#### Example 6: Square Root of Two
 
 ```java
 public class Sqrt {
@@ -187,6 +187,11 @@ public class Sqrt {
 		System.out.println("sqrt(2)=" + Math.sqrt(2));
 	}
 }
+```
+will output
+```
+sqrt(2)=1.414213562373095049
+sqrt(2)=1.4142135623730951
 ```
 
 ***
