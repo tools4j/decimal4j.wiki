@@ -1,10 +1,13 @@
+#### Table of Contents
 * [Example 1: Interest Calculation](#example-1-interest-calculation)
 * [Example 2: Circumference of a Circle](#example-2-circumference-of-a-circle)
 * [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#example-3-mean-and-standard-deviation-with-mutabledecimal)
+* [Example 4: Addition](#example-4-addition)
+* [Example 5: Multiplication](#example-5-multiplication)
 
 ***
 
-##### Example 1: Interest Calculation
+#### Example 1: Interest Calculation
 ```java
 public class Interest {
 	public static void main(String[] args) {
@@ -24,7 +27,7 @@ First quarter interest: $159.13
 
 ***
 
-##### Example 2: Circumference of a Circle
+#### Example 2: Circumference of a Circle
 ```java
 public class Circle {
 	public static void main(String[] args) {
@@ -49,7 +52,7 @@ Circumference with 5m radius is larger than 31.41m
 
 ***
 
-##### Example 3: Mean and Standard Deviation with ``MutableDecimal``
+#### Example 3: Mean and Standard Deviation with ``MutableDecimal``
 ```java
 public class MeanStdDev {
 	/* Random generator*/
@@ -82,7 +85,7 @@ StdDev: 1.0054683654
 
 ***
 
-##### Example 4: Addition
+#### Example 4: Addition
 ```java
 public class Add {
 	public static void main(String[] args) {
@@ -117,7 +120,7 @@ c+a = 4.125
 
 ***
 
-##### Example 5: Multiplication
+#### Example 5: Multiplication
 ```java
 public class Multiply {
 	public static void main(String[] args) {
