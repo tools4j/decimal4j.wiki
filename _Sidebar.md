@@ -6,6 +6,6 @@
 
 [Javadoc API](http://decimal4j.org/javadoc)
 
-[Zero Garbage/Native API](Native API)
+[Primitive Arithmetic API (Zero Garbage)](Primitive Arithmetic API)
 
 [Performance](Performance)
