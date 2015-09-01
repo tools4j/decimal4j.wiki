@@ -1,4 +1,44 @@
-##### Example 3: Mean and Standard Deviation
+###### Example 1: Interest Calculation
+```java
+public class Interest {
+	public static void main(String[] args) {
+		Decimal2f principal = Decimal2f.valueOf(9500);
+		Decimal3f rate = Decimal3f.valueOf(0.067);
+		Decimal2f time = Decimal2f.valueOf(1).divide(4);
+		Decimal2f interest = principal.multiplyBy(rate.multiplyExact(time));
+		System.out.println("First quarter interest:  $" + interest);
+	}
+}
+```
+
+will output
+```
+First quarter interest: $159.13
+```
+
+###### Example 2: Circumference of a Circle
+```java
+public class Circle {
+	public static void main(String[] args) {
+		Decimal18f PI = Decimal18f.valueOf(Math.PI);
+		Decimal2f radius = Decimal2f.valueOf(5);
+		Decimal2f circ = radius.multiplyBy(PI.multiply(2));
+		System.out.println("Circumference with 5m radius is ~" + circ + "m");
+		System.out.println("Circumference with 5m radius is ~" + (2*Math.PI * 5) + "m");
+
+		Decimal2f down = radius.multiplyBy(PI.multiply(2), RoundingMode.DOWN);
+		System.out.println("Circumference with 5m radius is larger than " + down + "m");
+	}
+}
+```
+
+will output
+```
+Circumference with 5m radius is ~31.42m
+Circumference with 5m radius is ~31.41592653589793m
+Circumference with 5m radius is larger than 31.41m
+```
+##### Example 3: Mean and Standard Deviation with ``MutableDecimal``
 ```java
 public class MeanStdDev {
 	/* Random generator*/
@@ -21,4 +61,10 @@ public class MeanStdDev {
 		System.out.println("StdDev: " + var.sqrt());
 	}
 }
+```
+will output something like
+```
+Mean: 0.0111499553
+Variance: 1.0109666338
+StdDev: 1.0054683654
 ```
