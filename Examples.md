@@ -1,3 +1,7 @@
+* [Example 1: Interest Calculation](#exampe-1)
+* [Example 2: Interest Calculation](#exampe-1)
+***
+
 ##### Example 1: Interest Calculation
 ```java
 public class Interest {
