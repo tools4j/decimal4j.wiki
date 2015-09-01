@@ -1,6 +1,6 @@
-* [Example 1: Interest Calculation](#exampe-1-interest-calculation)
-* [Example 2: Circumference of a Circle](#exampe-2-circumference-of-a-circle)
-* [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#exampe-3-mean-and-standard-deviation-with-mutabledecimal)
+* [Example 1: Interest Calculation](#example-1-interest-calculation)
+* [Example 2: Circumference of a Circle](#example-2-circumference-of-a-circle)
+* [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#example-3-mean-and-standard-deviation-with-mutabledecimal)
 
 ***
 
