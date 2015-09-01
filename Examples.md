@@ -6,7 +6,7 @@
 * [Example 5: Multiplication](#example-5-multiplication)
 * [Example 6: Square Root of Two](#example-6-square-root-of-two)
 * [Example 7: Gauss–Legendre to Calculate Digits of PI](#example-7-gausslegendre-to-calculate-digits-of-pi)
-# [Example 8: Zero Garbage with Native API](#example-8-zero-garbage-with-native-api)
+* [Example 8: Zero Garbage with Native API](#example-8-zero-garbage-with-native-api)
 
 ***
 
