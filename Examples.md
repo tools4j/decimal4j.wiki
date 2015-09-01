@@ -4,7 +4,7 @@
 * [Example 3: Mean and Standard Deviation with ``MutableDecimal``](#example-3-mean-and-standard-deviation-with-mutabledecimal)
 * [Example 4: Addition](#example-4-addition)
 * [Example 5: Multiplication](#example-5-multiplication)
-* [Example 6: Gauss–Legendre to Calculate Digits of PI](#example-6-gauss-legendre-to-calculate-digits-of-pi)
+* [Example 6: Gauss–Legendre to Calculate Digits of PI](#example-6-gausslegendre-to-calculate-digits-of-pi)
 
 ***
 
