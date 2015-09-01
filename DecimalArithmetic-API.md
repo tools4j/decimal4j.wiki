@@ -1,14 +1,14 @@
-#### Zero Garbage with ``DecimalArithmetic`` API
+#### Zero Garbage with `DecimalArithmetic` API
 
-The [DecimalArithmetic](https://github.com/tools4j/decimal4j/blob/master/src/main/java/org/decimal4j/api/DecimalArithmetic.java) class defines the basic native operations for Decimal numbers for one particular combination of scale, rounding mode and overflow mode. Native here means that Decimal values are simply represented by their underlying unscaled long value. All operations therefore use unscaled longs for Decimal arguments and return longs for Decimal number results.
+The [DecimalArithmetic](https://github.com/tools4j/decimal4j/blob/master/src/main/java/org/decimal4j/api/DecimalArithmetic.java) class defines the basic primitive operations for `Decimal` numbers for one particular combination of scale, rounding mode and overflow mode. Primitive here means that `Decimal` values are simply represented by their underlying unscaled `long` value. All operations therefore use unscaled longs for `Decimal` arguments and return longs for `Decimal` number results.
 
 See ``DecimalArithmetic`` [javadoc](http://decimal4j.org/javadoc/org/decimal4j/api/Decimal.html).
 
 ***
 
-###### Example: Zero Garbage with ``DecimalArithmetic`` API
+###### Example: Zero Garbage with `DecimalArithmetic` API
 ```java
-public class Native {
+public class ZeroGarbage {
 	public static void main(String[] args) throws IOException {
 		ScaleMetrics scale3 = Scales.getScaleMetrics(3);
 		DecimalArithmetic arith = scale3.getDefaultArithmetic();
