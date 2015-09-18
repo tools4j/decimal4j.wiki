@@ -1,10 +1,8 @@
-# Performance
-
-## Overview & Results
+### Overview & Results
 
 tbd
 
-## Running the performance benchmarks on your own machine
+### Running the performance benchmarks on your own machine
 
 #### Running all benchmarks with gradle
 
