@@ -1,6 +1,6 @@
 ### Overview & Results
 
-tbd
+![decimal4j performance overview](http://decimal4j.org/img/perf/d4j-perf-overview.png)
 
 ### Running the performance benchmarks on your own machine
 
