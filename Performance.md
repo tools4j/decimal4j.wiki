@@ -11,7 +11,7 @@ You can run the complete performance test suite via gradle with
 gradle jmh
 ```
 
-**Note:** running the full suite takes approximately 2.5 hours!
+**Note:** running the full suite takes approximately 3 hours!
 
 You can also run a single test as follows:
 
@@ -20,7 +20,19 @@ You can also run a single test as follows:
 gradle jmhJar
 ```
 
-2. Run a single test from your IDE, e.g. 
+2a. Run a single test from your IDE, e.g. 
 ```
 java org.decimal4j.jmh.AddBenchmark
 ```
+
+2b. Run a single test from command line, e.g.
+```
+java -cp build/libs/decimal4j-1.0.1-jmh.jar org.decimal4j.jmh.AddBenchmark
+```
+
+2c. Run all benchmarks from command line (simpler with gradle, see above)
+```
+java -cp build/libs/decimal4j-1.0.1-jmh.jar org.decimal4j.jmh.JmhRunner
+```
+
+**Note:** running the full suite takes approximately 3 hours!
