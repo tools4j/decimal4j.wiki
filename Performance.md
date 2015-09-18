@@ -1,10 +1,12 @@
-# Performance results for decimal4j
+# Performance
 
-#### Overview
+## Overview & Results
 
+tbd
 
+## Running the performance benchmarks on your own machine
 
-#### Running the performance benchmarks on your own machine
+#### Running all benchmarks with gradle
 
 You can run the complete performance test suite via gradle with
 ```
@@ -13,24 +15,26 @@ gradle jmh
 
 **Note:** running the full suite takes approximately 3 hours!
 
+#### Running selected benchmarks
+
 You can also run a single test as follows:
 
-1. Compile the jmh-jar file:
+###### 1. Compile the jmh-jar file:
 ```
 gradle jmhJar
 ```
 
-2a. Run a single test from your IDE, e.g. 
+###### 2a. Run a single test from your IDE, e.g. 
 ```
 java org.decimal4j.jmh.AddBenchmark
 ```
 
-2b. Run a single test from command line, e.g.
+###### 2b. Run a single test from command line, e.g.
 ```
 java -cp build/libs/decimal4j-1.0.1-jmh.jar org.decimal4j.jmh.AddBenchmark
 ```
 
-2c. Run all benchmarks from command line (simpler with gradle, see above)
+###### 2c. Run all benchmarks from command line (simpler with gradle, see above)
 ```
 java -cp build/libs/decimal4j-1.0.1-jmh.jar org.decimal4j.jmh.JmhRunner
 ```
