@@ -5,4 +5,5 @@
 * [DecimalArithmetic API](DecimalArithmetic API)  
 (for Zero Garbage Calculations)
 * [DoubleRounder Utility](DoubleRounder Utility)
+* [Test Coverage](Test Coverage)
 * [Performance](Performance)
