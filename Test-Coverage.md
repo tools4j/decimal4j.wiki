@@ -9,12 +9,15 @@ We know that test coverage does not guarantee bug free code. But we do believe t
 Hence we have tried hard to achieve a high test coverage for the decimal4j library. We are testing all arithmetic operations, all scales, all rounding modes etc. However this does not come for free: a full coverage build takes almost 7 hours on our build server! 
 
 This is why we have introduced different test variants for decimal4j builds:
-* **TINY: **
-* **SMALL: **
-* **STANDARD: ** standard test cases
-* **ALL:** all test cases, all scales, all rounding modes, largest number of random tests
+
+
+* **TINY:** small number of random tests (usually 100 per test)
+* **SMALL:** medium number of random tests (usually 1000 per test)
+* **STANDARD:** (default) standard test cases, medium number of random tests (usually 1000 per test)
+* **LARGE:** all test cases, all scales, all rounding modes, large number of random tests (usually 10000 per test) 
+* **ALL:** all test cases, all scales, all rounding modes, large number of random tests (usually 10000 per test)
 
 Test variants are controlled via system properties when running the build, e.g.
-`gradle clean jacoco test -DtestVariant=SMALL`
-
-### Running the Coverage Build
+```
+gradle clean jacoco test -DtestVariant=SMALL
+```
