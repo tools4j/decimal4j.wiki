@@ -12,7 +12,7 @@ This is why we have introduced different test variants for decimal4j builds. For
 
 ### Testing Variants
 | Variant  | Approx. Duration |
-| -------- | ---------------- |
+| :------: | ---------------: |
 | TINY     | ???              |
 | SMALL    | ???              |
 | STANDARD | 5min             |
