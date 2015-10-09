@@ -11,4 +11,6 @@
 
 [DoubleRounder Utility](DoubleRounder Utility)
 
+[Test Coverage](Test Coverage)
+
 [Performance](Performance)
