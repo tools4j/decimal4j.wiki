@@ -23,6 +23,4 @@ gradle clean jacoco test -DtestVariant=SMALL
 | Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNEC.** | **(all)** |
 | Rounding Modes + Overflow Check    | DOWN, UNNEC. | DOWN, **HALF_UP**, UNNEC. | DOWN, HALF_UP, UNNEC. | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNEC. | **(all)** |
 | Random Test #     | ~100          | **~1000**     | ~1000                        | **~10000**      | ~10000    |
-| Small ints        | -10..+10      | -10..+10      | **-20..+20**                 | -20..+20        | -20..+20  |
-| Power ten         | +/-10^i (i=0..18)| +0/**-1**/**+1** | +0/-1/+1               | +0/-1/+1        | +0/-1/+1/ **x0.5** |
-| min/max value     | 32bit, 64bit  | +0/**-1**/**+1** | +0/-1/+1                  | +0/-1/+1        | +0/-1/+1/ **x0.5**/ **x0.5+1**/ **x0.5-1** |
+| Special Values    | 44            | **89**        | **108**                      | **120**         | **163**   |
