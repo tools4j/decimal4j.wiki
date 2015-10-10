@@ -20,7 +20,7 @@ gradle clean jacoco test -DtestVariant=SMALL
 | ----------------- | ------------: | ------------: | ---------------------------: | --------------: | -------: |
 | Build Duration    | <2min         | <4min         | <6min                        |  ???            |      ~7h |
 | Tested Scales     | 0,9,18        | 0,**6**,9,18  | 0,6,9,18                     | 0,6,9,**17**,18 | **0-18** |
-| Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNECESSARY** | **(all)** |
-| Rounding Modes + Overflow Check    | DOWN, UNNEC- ESSARY | DOWN, **HALF_UP**, UNNEC- ESSARY | DOWN, HALF_UP, UNNEC- ESSARY | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNECESSARY | **(all)** |
+| Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNECESS.** | **(all)** |
+| Rounding Modes + Overflow Check    | DOWN, UNNECESS. | DOWN, **HALF_UP**, UNNECESS. | DOWN, HALF_UP, UNNECESS. | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNECESS. | **(all)** |
 | # of Random Tests | ~100          | **~1000**     | ~1000                        | **~10000**      | ~10000   |
 | Special Cases     | ~100          | **~1000**     | ~1000                        | **~10000**      | ~10000   |
