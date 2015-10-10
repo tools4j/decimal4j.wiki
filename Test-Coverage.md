@@ -26,7 +26,7 @@ gradle clean jacoco test -DtestVariant=SMALL
 | Special Values**  | 44            | **89**        | **108**                      | **120**         | **163**   |
 
 \* Random test count per unit test
-\
+
 \** Note that the number of special cases has a big impact on the build performance because the number is squared for operations with two arguments!
 
 Test scales can be controlled separately, to run STANDARD test with ALL scales:
