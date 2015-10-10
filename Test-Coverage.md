@@ -11,13 +11,13 @@ Hence we have tried hard to achieve a high test coverage for the decimal4j libra
 This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
 
 ### Testing Variants
-| Variant  | Build Duration | Tested Scales   | Tested Special Cases | Tested Rounding Modes | Random Tests |
-| :------: | -------------: | --------------: | -------------------: | --------------------: | -----------: | 
-| TINY     | ???            | 0,9,18        |                      |                       | ~100         |
-| SMALL    | ???            | 0, 6, 9, 18     |                      |                       | ~1000        |
-| STANDARD | ~5min          | 0, 6, 9, 18     |                      |                       | ~1000        |
-| LARGE    | ???            | 0, 6, 9, 17, 18 |                      |                       | ~10000       |
-| ALL      | !!! ~7h        | 0-18            |                      | ALL                   | ~10000       |
+| Variant  | Build Duration | Tested Scales | Rounding Modes      | Rounding Modes + Overflow Check | Random Tests |
+| :------: | -------------: | ------------: | ------------------: | ------------------------------: | -----------: | 
+| TINY     | ???            | 0,9,18        | DOWN, HALF_UP       | DOWN, UNNECESSARY               | ~100         |
+| SMALL    | ???            | 0,6,9,18      |                     |                                 | ~1000        |
+| STANDARD | ~5min          | 0,6,9,18      |                     |                                 | ~1000        |
+| LARGE    | ???            | 0,6,9,17,18   |                     |                                 | ~10000       |
+| ALL      | !!! ~7h        | 0-18          | (ALL)               | (ALL)                           | ~10000       |
 
 * **TINY:** small number of random tests (usually 100 per test)
 * **SMALL:** medium number of random tests (usually 1000 per test)
