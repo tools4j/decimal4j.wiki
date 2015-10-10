@@ -13,7 +13,7 @@ This is why we have introduced different test variants for decimal4j builds. For
 ### Testing Variants
 | Variant  | Build Duration | Tested Scales   | Tested Special Cases | Tested Rounding Modes | Random Tests |
 | :------: | -------------: | --------------: | -------------------: | --------------------: | -----------: | 
-| TINY     | ???            | 0, 9, 18        |                      |                       | ~100         |
+| TINY     | ???            | `0, 9, 18`        |                      |                       | ~100         |
 | SMALL    | ???            | 0, 6, 9, 18     |                      |                       | ~1000        |
 | STANDARD | ~5min          | 0, 6, 9, 18     |                      |                       | ~1000        |
 | LARGE    | ???            | 0, 6, 9, 17, 18 |                      |                       | ~10000       |
