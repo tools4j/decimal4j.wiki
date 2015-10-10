@@ -19,6 +19,12 @@ This is why we have introduced different test variants for decimal4j builds. For
 | LARGE    | ???            | 0,6,9,17,18   |                     |                                 | ~10000       |
 | ALL      | !!! ~7h        | 0-18          | (ALL)               | (ALL)                           | ~10000       |
 
+| Feature / Variant | TINY   | SMALL    | STANDARD | LARGE       | ALL  |
+| ----------------- | -----: | -------: | -------: | ----------: | ---: |
+| Build Duration    | <2min  | ???      |    ~5min |  ???        |  ~7h |
+| Tested Scales     | 0,9,18 | 0,6,9,18 | 0,6,9,18 | 0,6,9,17,18 | 0-18 |
+
+
 * **TINY:** small number of random tests (usually 100 per test)
 * **SMALL:** medium number of random tests (usually 1000 per test)
 * **STANDARD:** (default) standard test cases, medium number of random tests (usually 1000 per test)
