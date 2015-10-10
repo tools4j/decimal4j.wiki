@@ -24,7 +24,7 @@ This is why we have introduced different test variants for decimal4j builds. For
 | Build Duration    | <2min         | <4min         | <6min                        |  ???            |      ~7h |
 | Tested Scales     | 0,9,18        | 0,**6**,9,18  | 0,6,9,18                     | 0,6,9,**17**,18 | **0-18** |
 | Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNECESSARY** | **(all)** |
-| Rounding Modes + Overflow Check    | DOWN, UNNEC-ESSARY | DOWN, **HALF_UP**, UNNEC-ESSARY | DOWN, HALF_UP, UNNEC-ESSARY | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNEC-ESSARY | **(all)** |
+| Rounding Modes + Overflow Check    | DOWN, UNNEC- ESSARY | DOWN, **HALF_UP**, UNNEC- ESSARY | DOWN, HALF_UP, UNNEC- ESSARY | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNECESSARY | **(all)** |
 
 
 * **TINY:** small number of random tests (usually 100 per test)
