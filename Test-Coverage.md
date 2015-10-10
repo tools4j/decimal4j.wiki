@@ -14,7 +14,7 @@ This is why we have introduced different test variants for decimal4j builds. For
 | Variant  | Build Duration | Tested Scales | Rounding Modes      | Rounding Modes + Overflow Check | Random Tests |
 | :------: | -------------: | ------------: | ------------------: | ------------------------------: | -----------: | 
 | TINY     | ???            | 0,9,18        | DOWN, HALF_UP       | DOWN, UNNECESSARY               | ~100         |
-| SMALL    | ???            | 0,6,9,18      | DOWN, HALF_UP       | DOWN,HALF_UP,UNNECESSARY        | ~1000        |
+| SMALL    | ???            | 0,6,9,18      | DOWN, HALF_UP       | DOWN, HALF_UP, UNNECESSARY      | ~1000        |
 | STANDARD | ~5min          | 0,6,9,18      | DOWN, HALF_UP, HALF_EVEN | DOWN, HALF_UP, UNNECESSARY | ~1000        |
 | LARGE    | ???            | 0,6,9,17,18   |                     |                                 | ~10000       |
 | ALL      | !!! ~7h        | 0-18          | (ALL)               | (ALL)                           | ~10000       |
