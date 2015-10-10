@@ -24,3 +24,16 @@ gradle clean jacoco test -DtestVariant=SMALL
 | Rounding Modes + Overflow Check    | DOWN, UNNEC. | DOWN, **HALF_UP**, UNNEC. | DOWN, HALF_UP, UNNEC. | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNEC. | **(all)** |
 | Random Test #     | ~100          | **~1000**     | ~1000                        | **~10000**      | ~10000    |
 | Special Values    | 44            | **89**        | **108**                      | **120**         | **163**   |
+
+Test scales can be controlled separately, to run STANDARD test with ALL scales:
+```
+gradle clean jacoco test -DtestScales=ALL
+```
+
+Test cases can also be chosen separately, which impacts the special cases and # of random tests:
+```
+gradle clean jacoco test -DtestCases=ALL
+```
+Note that the number of special cases has a big impact on the build performance because the number is squared for operations with two arguments!
+
+Rounding modes and overflow modes are determined by the test variant only.
