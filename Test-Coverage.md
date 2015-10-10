@@ -11,13 +11,13 @@ Hence we have tried hard to achieve a high test coverage for the decimal4j libra
 This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
 
 ### Testing Variants
-| Variant  | Approx. Duration |
-| :------: | ---------------: |
-| TINY     | ???              |
-| SMALL    | ???              |
-| STANDARD | 5min             |
-| LARGE    | ???              |
-| ALL      | 7h !!!           |
+| Variant  | Build Duration | Tested Scales  | Tested Special Cases | Tested Rounding Modes | Random Tests |
+| :------: | -------------: | -------------: |  ------------------: | --------------------: | -----------: | 
+| TINY     | ???            |                |                      |                       |              |
+| SMALL    | ???            |                |                      |                       |              |
+| STANDARD | ~5min          |                |                      |                       |              |
+| LARGE    | ???            |                |                      |                       |              |
+| ALL      | !!! ~7h        |                |                      |                       |              |
 
 * **TINY:** small number of random tests (usually 100 per test)
 * **SMALL:** medium number of random tests (usually 1000 per test)
