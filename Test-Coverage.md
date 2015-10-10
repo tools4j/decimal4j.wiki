@@ -22,11 +22,11 @@ gradle clean jacoco test -DtestVariant=SMALL
 | Tested Scales     | 0,9,18        | 0,**6**,9,18  | 0,6,9,18                     | 0,6,9,**17**,18 | **0-18**  |
 | Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNEC.** | **(all)** |
 | Rounding Modes + Overflow Check    | DOWN, UNNEC. | DOWN, **HALF_UP**, UNNEC. | DOWN, HALF_UP, UNNEC. | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNEC. | **(all)** |
-| Random Tests*1      | 100          | **1000**     | 1000                        | **10000**      | 10000    |
-| Special Values*2 | 44            | **89**        | **108**                      | **120**         | **163**   |
+| Random Tests*     | 100          | **1000**     | 1000                        | **10000**      | 10000    |
+| Special Values#   | 44            | **89**        | **108**                      | **120**         | **163**   |
 
-\*1 Random test count per unit test
-\*2 Note that the number of special cases has a big impact on the build performance because the number is squared for operations with two arguments!
+\* Random test count per unit test
+\# Note that the number of special cases has a big impact on the build performance because the number is squared for operations with two arguments!
 
 Test scales can be controlled separately, to run STANDARD test with ALL scales:
 ```
