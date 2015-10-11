@@ -18,12 +18,12 @@ gradle clean jacoco test -DtestVariant=SMALL
 
 | Feature / Variant | TINY          | SMALL         | STANDARD                     | LARGE           | ALL       |
 | ----------------- | ------------: | ------------: | ---------------------------: | --------------: | --------: |
-| Build Duration    | <2min         | <4min         | <6min                        | ~10min          |      ~7h  |
+| Build Duration    | <2min         | <3min         | <5min                        | ??          |      ?? |
 | Tested Scales     | 0,9,18        | 0,**6**,9,18  | 0,6,9,18                     | 0,6,9,**17**,18 | **0-18**  |
 | Rounding Modes    | DOWN, HALF_UP | DOWN, HALF_UP | DOWN, HALF_UP, **HALF_EVEN** | **UP**, DOWN, HALF_UP, HALF_EVEN, **UNNEC.** | **(all)** |
 | Rounding Modes + Overflow Check    | DOWN, UNNEC. | DOWN, **HALF_UP**, UNNEC. | DOWN, HALF_UP, UNNEC. | **UP**, DOWN, HALF_UP, **HALF_EVEN**, UNNEC. | **(all)** |
 | Random Tests*     | 100          | **1000**       | 1000                         | **10000**       | 10000     |
-| Special Values**  | 61           | **141**        | **159**                      | **171**         | **231**   |
+| Special Values**  | 43           | **67**         | **99**                       | **171**         | **231**   |
 
 \* Random test count per unit test
 
