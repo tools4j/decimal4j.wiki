@@ -6,9 +6,13 @@
 
 We know that test coverage does not guarantee bug free code. But we do believe that lack of coverage is almost a guarantee for bugs! 
 
-Hence we have tried hard to achieve a high test coverage for the decimal4j library. We are testing all arithmetic operations, all scales, all rounding modes etc. However this does not come for free: a full coverage build takes almost 7 hours on our build server! 
+Hence we have tried hard to achieve a high test coverage for the decimal4j library. We are testing all arithmetic operations, all scales, all rounding modes etc. Most of our tests operate on two test sets: _random tests_ and _special case tests_.
 
-This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
+The _random tests_ simply generate random input values to test a certain function. We usually assert our actual results agains the expected value derived from an equivalent operation of the BigDecimal (the comprehensiveness of our testing has lead to finding and reporting JDK bugs in the BigDecimal class!)
+
+The _special case tests_ are constructed from special input values such as zero, one, minus one, powers of 10, integer and long min/max values etc. We also randomly choose mutable and immutable Decimal values and alter between equivalent alternatives to perform the tested operation. 
+
+All of this does not come for free: a full coverage build takes almost 7 hours on our build server! This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
 
 ### Testing Variants
 Test variants are controlled via system properties when running the build, e.g.
