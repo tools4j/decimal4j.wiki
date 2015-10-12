@@ -12,7 +12,7 @@ The _random tests_ simply generate random input values to test a certain functio
 
 The _special case tests_ are constructed from special input values such as zero, one, minus one, powers of 10, integer and long min/max values etc. We also randomly choose mutable and immutable Decimal values and alter between equivalent alternatives to perform the tested operation. 
 
-All of this does not come for free: a full coverage build takes almost 12 hours on our build server! This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
+All of this does not come for free: a full coverage build takes 12 hours on our build server! This is why we have introduced different test variants for decimal4j builds. For more information on test variants see next section.
 
 ### Testing Variants
 Test variants are controlled via system properties when running the build, e.g.
