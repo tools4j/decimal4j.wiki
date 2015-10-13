@@ -1,14 +1,26 @@
-### Overview & Results
+### Results
+
+###### Performance Overview
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)](http://decimal4j.org/img/d4j-perf-overview.png)
 
+###### Multiplication
+
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-multiply.png)](http://decimal4j.org/img/d4j-perf-multiply.png)
+
+###### Division
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-divide.png)](http://decimal4j.org/img/d4j-perf-divide.png)
 
+###### Multiplication/Division by Long-Value
+
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-by-long.png)](http://decimal4j.org/img/d4j-perf-by-long.png)
 
+###### Double Conversion
+
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-double-conversion.png)](http://decimal4j.org/img/d4j-perf-double-conversion.png)
+
+###### Rounding and Scaling
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-round-and-scale.png)](http://decimal4j.org/img/d4j-perf-round-and-scale.png)
 
