@@ -1,6 +1,16 @@
 ### Overview & Results
 
-![decimal4j performance overview](http://decimal4j.org/img/perf/d4j-perf-overview.png)
+![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)
+
+![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-multiply.png)
+
+![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-divide.png)
+
+![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-by-long.png)
+
+![decimal4j performance overview](http://decimal4j.org/img/d4j-double-conversion.png)
+
+![decimal4j performance overview](http://decimal4j.org/img/d4j-round-and-scale.png)
 
 ### Running the performance benchmarks on your own machine
 
