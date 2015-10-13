@@ -24,6 +24,10 @@
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-round-and-scale.png)](http://decimal4j.org/img/d4j-perf-round-and-scale.png)
 
+###### All results as CSV file
+
+[jmh-results.csv](http://decimal4j.org/perf/jmh-results.csv)
+
 ### Running the performance benchmarks on your own machine
 
 #### Running all benchmarks with gradle
