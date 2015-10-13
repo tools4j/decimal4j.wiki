@@ -1,13 +1,15 @@
 ### Results
 
-###### Performance Overview
-
-Performance statistics are given for
-* primitive double
-* BigDecimal
+Performance results for the following decimal4j types are given below:
 * Decimal (immutable)
 * MutableDecimal
-* primitive Decimal (here called native Decimal), see [DecimalArithmetic API](DecimalArithmetic API)
+* Primitive Decimal (here called native Decimal), see [DecimalArithmetic API](DecimalArithmetic API)
+
+As reference points we also list performance results for
+* Primitive double
+* BigDecimal
+
+###### Performance Overview
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)](http://decimal4j.org/img/d4j-perf-overview.png)
 
