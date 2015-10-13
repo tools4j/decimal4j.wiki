@@ -2,15 +2,15 @@
 
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)](http://decimal4j.org/img/d4j-perf-overview.png)
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-multiply.png)
+[![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-multiply.png)](http://decimal4j.org/img/d4j-perf-multiply.png)
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-divide.png)
+[![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-divide.png)](http://decimal4j.org/img/d4j-perf-divide.png)
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-by-long.png)
+[![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-by-long.png)](http://decimal4j.org/img/d4j-perf-by-long.png)
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-double-conversion.png)
+[![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-double-conversion.png)](http://decimal4j.org/img/d4j-perf-double-conversion.png)
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-round-and-scale.png)
+[![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-round-and-scale.png)](http://decimal4j.org/img/d4j-perf-round-and-scale.png)
 
 ### Running the performance benchmarks on your own machine
 
