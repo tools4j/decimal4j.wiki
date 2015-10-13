@@ -2,6 +2,13 @@
 
 ###### Performance Overview
 
+Performance statistics are given for
+* primitive double
+* BigDecimal
+* Decimal (immutable)
+* MutableDecimal
+* primitive Decimal (here called native Decimal), see [DecimalArithmetic API](DecimalArithmetic API)
+
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)](http://decimal4j.org/img/d4j-perf-overview.png)
 
 ###### Multiplication
