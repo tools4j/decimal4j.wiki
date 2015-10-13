@@ -1,6 +1,6 @@
 ### Overview & Results
 
-![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)
+![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)(http://decimal4j.org/img/d4j-perf-overview.png)
 
 ![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-multiply.png)
 
