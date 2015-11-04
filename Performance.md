@@ -11,12 +11,6 @@ As reference points we also list performance results for
 
 ###### Performance Overview
 
-The results have been run on our vRoot build server:
-* Linux 3.2.0-4-amd64
-* Debian GNU/Linux 7.9 (wheezy)
-* Intel Xeon E5-2620 CPU (2 dedicated cores)
-* JDK version 1.8.0_31
-
 [![decimal4j performance overview](http://decimal4j.org/img/d4j-perf-overview.png)](http://decimal4j.org/img/d4j-perf-overview.png)
 
 ###### Multiplication
@@ -42,6 +36,13 @@ The results have been run on our vRoot build server:
 ###### All results as CSV file
 
 [jmh-results.csv](http://decimal4j.org/perf/jmh-results.csv)
+
+###### Spec
+The results have been run on our vRoot build server:
+* Linux 3.2.0-4-amd64
+* Debian GNU/Linux 7.9 (wheezy)
+* Intel Xeon E5-2620 CPU (2 dedicated cores)
+* JDK version 1.8.0_31
 
 ### Running the performance benchmarks on your own machine
 
