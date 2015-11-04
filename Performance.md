@@ -41,7 +41,7 @@ As reference points we also list performance results for
 The results have been run on our vRoot build server:
 * Linux 3.2.0-4-amd64
 * Debian GNU/Linux 7.9 (wheezy)
-* Intel Xeon E5-2620 CPU (2 dedicated cores)
+* Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz (2 dedicated cores)
 * JDK version 1.8.0_31
 
 ### Running the performance benchmarks on your own machine
