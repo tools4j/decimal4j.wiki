@@ -1,4 +1,5 @@
-#### Release 1.0.1 --- (Nov 2015)
+#### Release 1.0.1
+###### Nov 2015
 
 We are proudly announcing the first release of decimal4j, an open source Java library for fast fixed precision arithmetic based on longs. Some of the main features include
 * Decimal numbers with up to 18 decimal places
