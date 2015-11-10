@@ -1,6 +1,6 @@
 #### Rounding Doubles with the DoubleRounder utility
 
-The decimal4j library provides a rounding utility to round double values to an arbitrary number decimal points between 0 and 18. The rounding is efficient and garbage free.
+The decimal4j library provides a rounding utility to round double values to an arbitrary number decimal points from 0 to 18. The rounding is efficient and garbage free.
 
 See `DoubleRounder` [source](https://github.com/tools4j/decimal4j/blob/master/src/main/java/org/decimal4j/util/DoubleRounder.java) or [javadoc](http://decimal4j.org/javadoc/1.0.1/org/decimal4j/util/DoubleRounder.html).
 
