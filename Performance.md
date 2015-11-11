@@ -43,6 +43,7 @@ The results have been run on our vRoot build server:
 * Debian GNU/Linux 7.9 (wheezy)
 * Intel(R) Xeon(R) CPU E5-2620 0 @ 2.00GHz (2 dedicated cores)
 * JDK version 1.8.0_31
+* JMH library version: 1.11.1
 
 ### Running the performance benchmarks on your own machine
 
