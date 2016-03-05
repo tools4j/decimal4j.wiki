@@ -2,7 +2,7 @@
 
 The [DecimalArithmetic](https://github.com/tools4j/decimal4j/blob/master/src/main/java/org/decimal4j/api/DecimalArithmetic.java) class defines the basic primitive operations for `Decimal` numbers for one particular combination of scale, rounding mode and overflow mode. Primitive here means that `Decimal` values are simply represented by their underlying unscaled `long` value. All operations therefore use unscaled longs for `Decimal` arguments and return longs for `Decimal` number results.
 
-See ``DecimalArithmetic`` [javadoc](http://decimal4j.org/javadoc/1.0.1/org/decimal4j/api/DecimalArithmetic.html).
+See ``DecimalArithmetic`` [javadoc](http://decimal4j.org/javadoc/latest/org/decimal4j/api/DecimalArithmetic.html).
 
 ***
 
