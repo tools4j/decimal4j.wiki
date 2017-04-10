@@ -238,9 +238,9 @@ DOUBLE: 3.141592653589793
 ***
 
 #### Example 8: Zero Garbage with DecimalArithmetic API
-See [DecimalArithmetic API](DecimalArithmetic API)
+See [DecimalArithmetic API](DecimalArithmetic-API)
 
 ***
 
 #### Example 9: Rounding Doubles with the DoubleRounder utility
-See [DoubleRounder Utility](DoubleRounder Utility)
+See [DoubleRounder Utility](DoubleRounder-Utility)
