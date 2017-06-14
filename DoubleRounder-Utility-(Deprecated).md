@@ -7,7 +7,7 @@ Notes:
 * This behaviour is very similar to that of the ``BigDecimal(double)`` constructor (but not to ``valueOf(double)`` which uses the string constructor).
 * The problem can be circumvented with a double rounding step to a higher precision first, but it is complicated and I am not going into the details here
 
-For those reasons and everything mentioned above in this post *we cannot recommend to use DoubleRounder.*
+For those reasons and everything mentioned above in this post **we cannot recommend to use DoubleRounder**.
 
 ###### Example: Rounding Doubles with the DoubleRounder utility 
 ```java
