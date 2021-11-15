@@ -35,12 +35,12 @@ gradle clean jacoco test -DtestVariant=SMALL
 
 Test scales can be controlled separately, to run STANDARD test with ALL scales:
 ```
-gradle clean jacoco test -DtestScales=ALL
+gradle clean build jacocoTestReport -DtestScales=ALL
 ```
 
 Test cases can also be chosen separately, which impacts the special cases and # of random tests:
 ```
-gradle clean jacoco test -DtestCases=ALL
+gradle clean build jacocoTestReport -DtestCases=ALL
 ```
 
 Rounding modes and overflow modes are determined by the test variant only.
