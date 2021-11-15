@@ -17,7 +17,7 @@ All of this does not come for free: a full coverage build takes 13 hours on our 
 ### Testing Variants
 Test variants are controlled via system properties when running the build, e.g.
 ```
-gradle clean jacoco test -DtestVariant=SMALL
+gradle clean build jacocoTestReport -DtestVariant=SMALL
 ```
 
 | Feature / Variant | TINY          | SMALL         | STANDARD                     | LARGE           | ALL       |
